@@ -1,0 +1,6 @@
+{
+  "name": "Dự Báo Đấu Thầu",
+  "description": "Hệ thống dự báo khả năng tham gia thầu và đề xuất top nhà thầu phù hợp dựa trên thuật toán máy học tối ưu và trí tuệ nhân tạo Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
